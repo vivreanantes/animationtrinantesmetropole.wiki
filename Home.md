@@ -4,7 +4,7 @@ Bienvenue sur le wiki de l'application animationtrinantesmetropole .
 
 ## Génération de apk (Android)
 
-_(on fournit aux développeur le keystore et le mot-de-passe XXXXXXX )_
+_(on fournit aux développeurs le keystore_ release_animationtrinantesmetropole2.keystore _et le mot-de-passe_ XXXXXXX _)_
 
 - SET ANDROID_HOME=C:\dev\android-sdk
 - SET JAVA_HOME=C:\dev\jdk1.8.0_66

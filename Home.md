@@ -12,7 +12,7 @@ _(on fournit aux développeurs le keystore_ release_animationtrinantesmetropole2
 - del /Q C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\debug\android-release-aligned.apk
 - del /Q C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release.apk
 - cd C:\dev\github-repositories\animationtrinantesmetropole
-ionic cordova build --prod --release android
+- ionic cordova build --prod --release android
 
 - cd %JAVA_HOME%
 - jarsigner -sigalg SHA1withRSA -digestalg SHA1 -keystore C:\dev\github-repositories\release_animationtrinantesmetropole2.keystore -storepass _XXXXXXX_ -keypass _XXXXXXX_ C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk mieuxvivreanantes

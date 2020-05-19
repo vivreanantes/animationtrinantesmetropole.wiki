@@ -6,28 +6,31 @@ Bienvenue sur le wiki de l'application animationtrinantesmetropole .
 
 _(on fournit aux développeur le keystore et le mot-de-passe)_
 
-SET ANDROID_HOME=C:\dev\android-sdk
-SET JAVA_HOME=C:\dev\jdk1.8.0_66
-SET ZIPALIGNDIR=C:\dev\android-sdk\build-tools\28.0.3
-del /Q C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\debug\android-release-aligned.apk
-del /Q C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release.apk
-cd C:\dev\github-repositories\animationtrinantesmetropole
+- SET ANDROID_HOME=C:\dev\android-sdk
+- SET JAVA_HOME=C:\dev\jdk1.8.0_66
+- SET ZIPALIGNDIR=C:\dev\android-sdk\build-tools\28.0.3
+- del /Q C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\debug\android-release-aligned.apk
+- del /Q C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release.apk
+- cd C:\dev\github-repositories\animationtrinantesmetropole
 ionic cordova build --prod --release android
 
-cd %JAVA_HOME%
-jarsigner -sigalg SHA1withRSA -digestalg SHA1 -keystore C:\dev\github-repositories\release_animationtrinantesmetropole2.keystore -storepass <XXXXXXX> -keypass <XXXXXXX> C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk mieuxvivreanantes
+- cd %JAVA_HOME%
+- jarsigner -sigalg SHA1withRSA -digestalg SHA1 -keystore C:\dev\github-repositories\release_animationtrinantesmetropole2.keystore -storepass <XXXXXXX> -keypass <XXXXXXX> C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk mieuxvivreanantes
 
-cd %ZIPALIGNDIR%
-zipalign -v 4 C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release.apk
+- cd %ZIPALIGNDIR%
+- zipalign -v 4 C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release.apk
 
 ## Déploiement sur Play Store
+
+_(uniquement par les personnes habilitées)_
 
 - Connexion au playstore 
 _https://play.google.com/apps/publish/?dev_acc=16969586171229879628#AppListPlace_
 
 - Choisir l'application
 Menu "Gestion de la publication / Versions de l'application"
-Prendre le fichier _C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\android-release.apk_
+
+- Prendre le fichier _C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\android-release.apk_
 
 # Branches
 

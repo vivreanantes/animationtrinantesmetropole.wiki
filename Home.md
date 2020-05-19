@@ -4,7 +4,7 @@ Bienvenue sur le wiki de l'application animationtrinantesmetropole .
 
 ## Génération de apk (Android)
 
-_(on fournit aux développeur le keystore et le mot-de-passe)_
+_(on fournit aux développeur le keystore et le mot-de-passe XXXXXXX )_
 
 - SET ANDROID_HOME=C:\dev\android-sdk
 - SET JAVA_HOME=C:\dev\jdk1.8.0_66
@@ -15,7 +15,7 @@ _(on fournit aux développeur le keystore et le mot-de-passe)_
 ionic cordova build --prod --release android
 
 - cd %JAVA_HOME%
-- jarsigner -sigalg SHA1withRSA -digestalg SHA1 -keystore C:\dev\github-repositories\release_animationtrinantesmetropole2.keystore -storepass <XXXXXXX> -keypass <XXXXXXX> C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk mieuxvivreanantes
+- jarsigner -sigalg SHA1withRSA -digestalg SHA1 -keystore C:\dev\github-repositories\release_animationtrinantesmetropole2.keystore -storepass _XXXXXXX_ -keypass _XXXXXXX_ C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk mieuxvivreanantes
 
 - cd %ZIPALIGNDIR%
 - zipalign -v 4 C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\app-release.apk

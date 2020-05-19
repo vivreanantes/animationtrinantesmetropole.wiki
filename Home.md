@@ -58,5 +58,11 @@ Les apks sont ici : https://drive.google.com/open?id=1skJQEtcafciXDRcS30U3ovOrOW
 Sur Google Play : 
 * Animation tri Nantes Métropole 
 
+# Pb compilation
+
+npm install @ionic-native/core --save
+npm install @ionic-native/geolocation --save
+ionic plugin add corodva-plugin-geolocation
+
 
 

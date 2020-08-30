@@ -64,5 +64,10 @@ npm install @ionic-native/core --save
 npm install @ionic-native/geolocation --save
 ionic plugin add corodva-plugin-geolocation
 
+# Spécifications
+
+Les images petites sont en 150*150
+Les images grandes sont en 512*512
+
 
 

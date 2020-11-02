@@ -1,4 +1,8 @@
-## Déroulement
+## Objet des tests
+Il s'agit de tester la future version de "Mieux trier à Nantes" qui sera axée Zéro Déchet : les acteurs locaux, les recettes Zéro Déchet, les alternatives... Mais aussi toujours le tri, le réemploi, le vrac, les repairs cafés, des jeux, les jours de collectes...
+Cette application est développée bénévolement par l'association "Mieux trier à Nantes"
+
+## Déroulement des tests
 Les tests se dérouleront principalement sur novembre 2020.
 Nous allons tester l'application page par page. 
 La dernière version de l'application est [ici (1 novembre)](https://drive.google.com/file/d/12pbc0ifzhsgzXQflLm6jZP8DQGOstZd0/view?usp=drivesdk) .

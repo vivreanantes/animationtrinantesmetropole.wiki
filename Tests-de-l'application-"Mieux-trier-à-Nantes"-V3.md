@@ -2,7 +2,7 @@
 Nous allons tester page par page. 
 La dernière version de l'application : https://drive.google.com/file/d/12pbc0ifzhsgzXQflLm6jZP8DQGOstZd0/view?usp=drivesdk
 
-## Tests 1 : l'aspect des pages "recettes Zéro Déchet" - besoin de photos (à partir du 02/11)
+## Tests 1 : aspect des pages "Recettes Zéro Déchet" (besoin de photos) (à partir du 02/11)
 ### Intro
 Alice a réalisé plusieurs catalogues de recettes zéro déchet. Nous allons intégrer son cahier de recette "Concentré de recettes et astuces d’hygiène et beauté zéro déchet à faire soi-même". Il est [ici](http://lagalerieduzerodechet.fr/?page_id=2363).
 **Alice est responsable du contenu.**

@@ -1,7 +1,7 @@
 ## Déroulement
 Les tests se dérouleront principalement sur novembre 2020.
 Nous allons tester l'application page par page. 
-La dernière version de l'application : https://drive.google.com/file/d/12pbc0ifzhsgzXQflLm6jZP8DQGOstZd0/view?usp=drivesdk
+La dernière version de l'application est [ici (1 novembre)](https://drive.google.com/file/d/12pbc0ifzhsgzXQflLm6jZP8DQGOstZd0/view?usp=drivesdk) .
 
 ## Tests 1 : aspect des pages "Recettes Zéro Déchet" (besoin de photos) (à partir du 02/11)
 ### Intro

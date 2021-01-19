@@ -40,7 +40,7 @@ Menu "Gestion de la publication / Versions de l'application"
 
 ionic cordova build browser --prod --release
 
-and copy all from the /platforms/browser/www folder to your webserver
+and copy all from the C:\dev\github-repositories\animationtrinantesmetropole\platforms\browser\www folder to your webserver
 
 # Branches
 

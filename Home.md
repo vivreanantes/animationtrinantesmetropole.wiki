@@ -35,6 +35,13 @@ Menu "Gestion de la publication / Versions de l'application"
 
 - Prendre le fichier _C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\android-release.apk_
 
+
+## Génération de la version web
+
+ionic cordova build browser --prod --release
+
+and copy all from the /platforms/browser/www folder to your webserver
+
 # Branches
 
 * La prod : master 

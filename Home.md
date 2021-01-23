@@ -77,7 +77,8 @@ Les images petites sont en 150*150
 Les images grandes sont en 512*512
 
 # Pipedream
-Aller sur le workflow de Trisacs : https://pipedream.com/@chris-ren/mieux-trier-a-nantes-trisacs-p_pWCY6RW
-Conteneurs : https://pipedream.com/@chris-ren/mieux-trier-a-nantes-conteneurs-p_pWCZae
+* Aller sur le workflow de Trisacs : https://pipedream.com/@chris-ren/mieux-trier-a-nantes-trisacs-p_pWCY6RW
+* Aller sur le workflow des Conteneurs : https://pipedream.com/@chris-ren/mieux-trier-a-nantes-conteneurs-p_pWCZae
+* Aller sur le workflow des Jours de collecte : https://pipedream.com/@chris-ren/mieux-trier-a-nantes-jours-de-collectes-des-dechets-a-nantes-p_gYCQL6
 
 

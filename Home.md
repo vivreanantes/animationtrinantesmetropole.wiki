@@ -71,6 +71,11 @@ npm install @ionic-native/core --save
 npm install @ionic-native/geolocation --save
 ionic plugin add corodva-plugin-geolocation
 
+# compilation pour le web
+
+ionic cordova platform add browser
+ionic cordova build browser --prod
+
 # Spécifications
 
 Les images petites sont en 150*150

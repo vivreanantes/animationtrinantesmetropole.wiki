@@ -73,13 +73,16 @@ ionic plugin add corodva-plugin-geolocation
 
 # compilation pour le web
 
-ionic cordova platform add browser
-ionic cordova build browser --prod
+ionic cordova platform add browser; ionic cordova build browser --prod
+
+ionic cordova build --prod --release browser
+
 
 # Spécifications
 
-Les images petites sont en 150*150
-Les images grandes sont en 512*512
+Les images petites sont en 150*150 .
+
+Les images grandes sont en 512*512 .
 
 # Pipedream - Backoffice
 

@@ -35,13 +35,6 @@ Menu "Gestion de la publication / Versions de l'application"
 
 - Prendre le fichier _C:\dev\github-repositories\animationtrinantesmetropole\platforms\android\app\build\outputs\apk\release\android-release.apk_
 
-
-## Génération de la version web
-
-ionic cordova build browser --prod --release
-
-and copy all from the C:\dev\github-repositories\animationtrinantesmetropole\platforms\browser\www folder to your webserver
-
 # Branches
 
 * La prod : master 
@@ -77,6 +70,15 @@ ionic cordova platform add browser; ionic cordova build browser --prod
 
 ionic cordova build --prod --release browser
 
+
+
+## Génération de la version web
+
+_Uniquement la 1ère fois : ionic cordova platform add browser; ionic cordova build browser --prod_
+
+Les autres fois : 
+* ionic cordova build --prod --release browser
+* and copy all from the C:\dev\github-repositories\animationtrinantesmetropole\platforms\browser\www folder to your webserver
 
 # Spécifications
 

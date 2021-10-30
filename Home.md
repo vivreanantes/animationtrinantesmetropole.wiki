@@ -37,11 +37,11 @@ Menu "Gestion de la publication / Versions de l'application"
 
 ## Génération de la version web
 
-_Uniquement la 1ère fois : ionic cordova platform add browser; ionic cordova build browser --prod_
+_Uniquement la 1ère fois : ionic cordova platform add browser_
 
 Les autres fois : 
-* ionic cordova build --prod --release browser
-* and copy all from the C:\dev\github-repositories\animationtrinantesmetropole\platforms\browser\www folder to your webserver
+* ionic cordova build browser --prod
+* copier tout de C:\dev\github-repositories\animationtrinantesmetropole\platforms\browser\www vers le répertoire www de ovh
 
 # Branches
 

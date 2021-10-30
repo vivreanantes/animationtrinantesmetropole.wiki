@@ -45,9 +45,8 @@ Les autres fois :
 
 # Branches
 
-* La prod : master 
+* La version en cours de 'Mieux trier à Nantes" : MieuxTrierANantesV3
 * La future version de 'Animation tri Nantes Métropole" : new_datas_for_version_2
-* La future version de 'Mieux trier à Nantes" : pas encore définie.
 
 # Projets
 

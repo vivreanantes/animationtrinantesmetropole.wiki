@@ -77,6 +77,32 @@ Les images petites sont en 150*150 .
 
 Les images grandes sont en 512*512 .
 
+# overpass
+
+Aller sur https://overpass-turbo.eu/
+
+`[out:json]`
+`[timeout:300]; // 300 milliseconds = 5 minutes`
+`(area["name"="Loire-Atlantique"];)->.searchArea;`
+`(`
+    `node["second_hand"="only"](area.searchArea);`
+    `way["second_hand"="only"](area.searchArea);`
+    `node["amenity"="givebox"](area.searchArea);`
+    `node["amenity"="public_bookcase"](area.searchArea);`
+    `node["bulk_purchase"="only"](area.searchArea);`
+    `way["bulk_purchase"="only"](area.searchArea);`
+    `relation["bulk_purchase"="only"](area.searchArea);`
+    `node[repair=assisted_self_service](area.searchArea);`
+`);`
+`// print results`
+`out body;`
+`>;`
+`out skel qt;`
+
+Faire exporter "GeoJSON"
+
+Envoyer vers https://www.mieuxtrieranantes.fr/Structures_AvantOperationsManuelles.json
+
 # Pipedream - Backoffice
 
 * [Mieux trier à Nantes - Trisacs](https://pipedream.com/@chris-ren/mieux-trier-a-nantes-trisacs-p_pWCY6RW/)
